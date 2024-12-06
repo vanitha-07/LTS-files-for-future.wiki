@@ -14,7 +14,7 @@ Open add people through GITHUB **user ID** and **Email ID**
 
 We received invitation **Mail** Then click Accept invitation
 
-# WE HOW TO LEARNED AND CREATE REPOSITORY
+ WE HOW TO LEARNED AND CREATE REPOSITORY
 
 * Click + **symbol**
 
@@ -29,7 +29,7 @@ We received invitation **Mail** Then click Accept invitation
 * Create a new file --> type the name --> then click commit changes
 
 
-# VISUAL STUDIO CODE
+ VISUAL STUDIO CODE
 
 1.Git clone:
 
